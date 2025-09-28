@@ -1,4 +1,4 @@
-package EI_Assignment_DesignPatterns.behavioura;
+git remote add origin https://github.com/aaryanlimbasiya/ass-1.gitpackage EI_Assignment_DesignPatterns.behavioura;
 
 public class ObserverDemo {
     public static void main(String[] args) {
